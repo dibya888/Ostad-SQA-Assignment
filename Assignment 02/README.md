@@ -88,21 +88,21 @@ All other test cases passed. The failed test case needs to be retested after the
 
 ### Epic
 
-![QPL-1 epic with its child stories](images/epic.png)
+<img width="941" height="425" alt="image" src="https://github.com/user-attachments/assets/52644ba1-73f1-45ae-b6f2-4801fa20b87e" />
 
 ### Trello Cards
 
-![Trello board, view 1: test cases by execution status](images/trello-1.png)
+<img width="941" height="425" alt="image" src="https://github.com/user-attachments/assets/1efaf600-6303-46b6-af0a-f798521b3195" />
 
-![Trello board, view 2: test cases by execution status](images/trello-2.png)
+<img width="940" height="401" alt="image" src="https://github.com/user-attachments/assets/630871bb-6682-44d1-adb7-adf6635f6349" />
 
-![Trello board, view 3: test cases by execution status](images/trello-3.png)
+<img width="940" height="402" alt="image" src="https://github.com/user-attachments/assets/0eac31d7-aad8-4b7f-859f-3d10324db720" />
 
-![Trello board, view 4: test cases by execution status](images/trello-4.png)
+<img width="940" height="395" alt="image" src="https://github.com/user-attachments/assets/cb51b8eb-2823-41a9-8d61-7d0121f4ae63" />
 
-![Trello board, view 5: test cases by execution status](images/trello-5.png)
+<img width="940" height="400" alt="image" src="https://github.com/user-attachments/assets/ae94cc10-e3bd-41e5-b757-086d719b1b2e" />
 
-![Trello board, view 6: test cases by execution status](images/trello-6.png)
+<img width="940" height="401" alt="image" src="https://github.com/user-attachments/assets/3183dd60-2e24-4cec-8c8f-33559cd736ca" />
 
 ## Sample Links
 
