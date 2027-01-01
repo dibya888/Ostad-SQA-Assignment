@@ -108,11 +108,7 @@ The objective of this assignment was to understand API request and response stru
 
 ## Screenshot Evidence
 
-> 📷 **Screenshot placeholder:** successful POST request in Postman.
-
-<!-- Add your image, then uncomment the line below and delete the placeholder above.
-![Successful POST request to add a new product using Postman](images/post-request.png)
--->
+<img width="1917" height="1030" alt="image" src="https://github.com/user-attachments/assets/14a99ba3-8ae2-4547-8419-a3f28c34130a" />
 
 **Figure 1:** Successful POST request to add a new product using Postman.
 
